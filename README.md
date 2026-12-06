@@ -10,8 +10,6 @@ Pemantauan titik api masih banyak bergantung pada pengamatan manual dari menara 
 
 - Aplikasi: https://firevision-kelompok2.streamlit.app/
 
-![Demo aplikasi](assets/demo.png)
-
 ## Dataset
 
 | Atribut | Keterangan |
