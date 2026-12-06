@@ -1,0 +1,12 @@
+# Model disimpan di Hugging Face Hub, bukan GitHub
+*.keras
+*.h5
+
+# Lingkungan virtual & cache
+.venv/
+venv/
+__pycache__/
+
+# Kredensial
+.env
+.streamlit/secrets.toml
