@@ -1,4 +1,4 @@
-# 🔥 FireVision
+#FireVision
 
 Sistem klasifikasi citra kebakaran hutan berbasis transfer learning.
 
