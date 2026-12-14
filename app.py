@@ -9,7 +9,7 @@ from PIL import Image
 from tensorflow.keras.applications.mobilenet_v2 import preprocess_input
 
 REPO_ID = "ManFthr/FireVision"
-MODEL_FILE = "FireVision.keras"
+MODEL_FILE = "FireVisions.keras"
 MAX_MB = 20
 THRESHOLD = 0.70
 THRESHOLD_TXT = "0,70"
