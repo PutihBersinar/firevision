@@ -8,7 +8,7 @@ from huggingface_hub import hf_hub_download
 from PIL import Image
 from tensorflow.keras.applications.mobilenet_v2 import preprocess_input
 
-REPO_ID = "peaas/FireVision"
+REPO_ID = "ManFthr/FireVision"
 MODEL_FILE = "FireVision.keras"
 MAX_MB = 20
 THRESHOLD = 0.70
